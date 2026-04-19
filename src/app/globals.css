@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #0E1B31;
+  --navy: #0E1B31;
+  --gold: #C5A059;
+  --gold-light: #D4B77E;
+  --charcoal: #333333;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  
+  --color-navy: #0E1B31;
+  --color-gold: #C5A059;
+  --color-gold-light: #D4B77E;
+  --color-charcoal: #333333;
+
+  --font-sans: var(--font-inter);
+  --font-serif: var(--font-playfair);
+  
+  --animate-shimmer: shimmer 2s infinite linear;
+  
+  @keyframes shimmer {
+    from {
+      background-position: -200% 0;
+    }
+    to {
+      background-position: 200% 0;
+    }
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--navy);
+  font-family: var(--font-inter), sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-playfair), serif;
+}
